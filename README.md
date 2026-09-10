@@ -4,7 +4,7 @@ A self-hosted Security Information and Event Management (SIEM) deployment built 
 
 ## Project Summary
 
-I deployed a Wazuh SIEM manager on a Proxmox virtual machine and enrolled agents across a mix of physical laptops and additional VMs. The goal was to build hands-on experience with SIEM architecture, agent management, log ingestion, and alert triage  -  the same fundamentals used in SOC analyst and security engineering roles.
+I deployed a Wazuh SIEM manager on a Proxmox virtual machine and enrolled agents across a mix of physical laptops and additional VMs. The goal was to build hands-on experience with SIEM architecture, agent management, log ingestion, and alert triage. 
 
 ## Why I Built This
 
